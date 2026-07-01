@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divisor de tickets</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Web simple para reparto de gastos</p>
+          <h1>Divisor de tickets del piso</h1>
+          <p class="subtitle">
+            Asigna cada producto a una categoría y revisa el resumen por ticket y por total.
+          </p>
+        </div>
+        <button id="resetButton" class="secondary-btn">Borrar asignaciones</button>
+      </header>
+
+      <section class="progress-card">
+        <div class="progress-meta">
+          <span id="progressText">Producto 1 de 0</span>
+          <span id="assignedText">0 de 0 asignados</span>
+        </div>
+        <div class="progress-bar">
+          <div id="progressBar" class="progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="card current-card">
+        <div class="card-header">
+          <div>
+            <p id="ticketLabel" class="ticket-label"></p>
+            <h2 id="productTitle"></h2>
+          </div>
+          <div class="price-pill" id="priceValue"></div>
+        </div>
+
+        <p class="ticket-owner" id="ticketOwner"></p>
+
+        <div class="ticket-nav" id="ticketNav"></div>
+
+        <div class="buttons-grid" id="buttonsGrid"></div>
+
+        <div class="nav-buttons">
+          <button id="prevButton" class="secondary-btn">Anterior</button>
+          <button id="nextButton" class="primary-btn">Siguiente</button>
+        </div>
+      </section>
+
+      <section class="card summary-card">
+        <h2>Resumen por ticket</h2>
+        <div id="ticketSummary"></div>
+      </section>
+
+      <section class="card totals-card">
+        <h2>Totales por categoría</h2>
+        <div id="totalsSummary"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
